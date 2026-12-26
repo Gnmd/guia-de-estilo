@@ -1,0 +1,389 @@
+{
+ "nome": "Pessoa Exemplo",
+ "titulo": "Guia de estilo",
+ "subtitulo": "Trabalho e fim de semana, em uma cidade de clima ameno. Exemplo fictício.",
+ "idioma": "pt-BR",
+ "pasta_pecas": "pecas",
+ "pecas": {
+  "camisa_branca": {
+   "nome": "Camisa branca",
+   "grupo": "Partes de cima",
+   "situacao": "tem",
+   "cor": "#f8f8f5"
+  },
+  "camisa_azul": {
+   "nome": "Camisa azul-clara",
+   "grupo": "Partes de cima",
+   "situacao": "1",
+   "cor": "#b9cfe8",
+   "nota": "algodão encorpado"
+  },
+  "trico_vinho": {
+   "nome": "Tricô vinho",
+   "grupo": "Partes de cima",
+   "situacao": "2",
+   "cor": "#5e1f2e",
+   "nota": "malha fina, gola careca"
+  },
+  "camiseta_marinho": {
+   "nome": "Camiseta marinho",
+   "grupo": "Partes de cima",
+   "situacao": "tem",
+   "cor": "#1d2f4f"
+  },
+  "blazer_grafite": {
+   "nome": "Blazer grafite",
+   "grupo": "Terceiras peças",
+   "situacao": "1",
+   "cor": "#3f4245",
+   "nota": "pouca estrutura"
+  },
+  "jaqueta_oliva": {
+   "nome": "Jaqueta oliva",
+   "grupo": "Terceiras peças",
+   "situacao": "opcional",
+   "cor": "#59613b"
+  },
+  "calca_preta": {
+   "nome": "Calça reta preta",
+   "grupo": "Partes de baixo",
+   "situacao": "tem",
+   "cor": "#1c1c1e"
+  },
+  "calca_areia": {
+   "nome": "Calça areia",
+   "grupo": "Partes de baixo",
+   "situacao": "1",
+   "cor": "#cbb894",
+   "nota": "alfaiataria leve"
+  },
+  "jeans": {
+   "nome": "Jeans escuro",
+   "grupo": "Partes de baixo",
+   "situacao": "tem",
+   "cor": "#26344d"
+  },
+  "mocassim": {
+   "nome": "Mocassim marrom",
+   "grupo": "Sapatos",
+   "situacao": "1",
+   "cor": "#6b3f26",
+   "nota": "couro liso"
+  },
+  "tenis": {
+   "nome": "Tênis branco",
+   "grupo": "Sapatos",
+   "situacao": "tem",
+   "cor": "#f1f1ee"
+  },
+  "oculos": {
+   "nome": "Óculos de sol",
+   "grupo": "Acessórios",
+   "situacao": "2",
+   "cor": "#4a2c1f",
+   "nota": "tartaruga",
+   "sugestao": [
+    4,
+    5
+   ]
+  }
+ },
+ "etapas": {
+  "1": {
+   "titulo": "Comece por aqui",
+   "quando": "próximos dois meses",
+   "texto": "Cobre a semana de trabalho inteira."
+  },
+  "2": {
+   "titulo": "Para o frio",
+   "quando": "antes do inverno",
+   "texto": "Uma camada e um acessório."
+  }
+ },
+ "nao_comprar": [
+  "**Outra calça preta:** a que você tem está boa e entra em três looks."
+ ],
+ "paginas": [
+  {
+   "tipo": "texto",
+   "titulo": "A direção: simples e com cor",
+   "lead": "Você quer parecer mais segura nas reuniões sem perder o jeito informal da equipe.",
+   "blocos": [
+    {
+     "h3": "Três regras",
+     "lista": [
+      "**Uma cor por vez.** Base neutra e um ponto de vinho ou azul.",
+      "**Terceira peça em reunião.** O blazer resolve em dez segundos.",
+      "**Barra feita.** Calça sobrando no pé derruba qualquer look."
+     ]
+    },
+    {
+     "h3": "Sua semana, já vestida",
+     "tabela": {
+      "colunas": [
+       "Quando",
+       "Onde",
+       "O que vestir"
+      ],
+      "linhas": [
+       [
+        "Segunda a quinta",
+        "Escritório",
+        "Looks 1 a 3, com o blazer na cadeira."
+       ],
+       [
+        "Sexta",
+        "Casa",
+        "Camiseta e jeans; camisa por cima se houver vídeo."
+       ],
+       [
+        "Fim de semana",
+        "Livre",
+        "Looks 4 a 6."
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "titulo": "Suas cores",
+   "blocos": [
+    {
+     "p": [
+      "**Contraste médio.** Tons profundos funcionam bem; preto com branco puro endurece um pouco."
+     ]
+    },
+    {
+     "h3": "Perto do rosto",
+     "cores": [
+      [
+       "#5e1f2e",
+       "Vinho",
+       "assinatura"
+      ],
+      [
+       "#1d2f4f",
+       "Marinho",
+       "principal"
+      ],
+      [
+       "#b9cfe8",
+       "Azul-claro",
+       "trabalho"
+      ],
+      [
+       "#59613b",
+       "Oliva",
+       "apoio"
+      ],
+      [
+       "#f8f8f5",
+       "Branco",
+       "camisas"
+      ]
+     ]
+    },
+    {
+     "h3": "O ano na sua cidade",
+     "clima": {
+      "Cidade Exemplo": [
+       [
+        19,
+        28
+       ],
+       [
+        19,
+        28
+       ],
+       [
+        18,
+        27
+       ],
+       [
+        16,
+        25
+       ],
+       [
+        13,
+        23
+       ],
+       [
+        12,
+        22
+       ],
+       [
+        11,
+        22
+       ],
+       [
+        12,
+        24
+       ],
+       [
+        14,
+        25
+       ],
+       [
+        16,
+        26
+       ],
+       [
+        17,
+        27
+       ],
+       [
+        18,
+        28
+       ]
+      ]
+     }
+    },
+    {
+     "pequeno": "Teste em casa: segure o tricô vinho e a camisa branca junto ao rosto, perto da janela."
+    }
+   ]
+  },
+  {
+   "tipo": "looks",
+   "titulo": "Trabalho",
+   "lead": "Reuniões na maior parte dos dias, sem regra formal de roupa.",
+   "looks": [
+    {
+     "nome": "Reunião",
+     "quando": "18 a 25 °C",
+     "texto": "Camisa azul, blazer grafite, calça areia, mocassim.",
+     "dica": "O blazer sai na mesa e volta na reunião.",
+     "pecas": [
+      "camisa_azul",
+      "blazer_grafite",
+      "calca_areia",
+      "mocassim"
+     ]
+    },
+    {
+     "nome": "Dia comum",
+     "quando": "Ano todo",
+     "texto": "Camisa branca, calça preta, mocassim.",
+     "dica": "Só o sapato é novo.",
+     "pecas": [
+      "camisa_branca",
+      "calca_preta",
+      "mocassim"
+     ]
+    },
+    {
+     "nome": "Manhã fria",
+     "quando": "Abaixo de 18 °C",
+     "texto": "Tricô vinho sobre camisa branca, calça preta, blazer.",
+     "dica": "Sua cor de assinatura.",
+     "pecas": [
+      "trico_vinho",
+      "camisa_branca",
+      "calca_preta",
+      "blazer_grafite"
+     ]
+    }
+   ],
+   "rodape": "**Regra da casa.** Se a empresa tiver código de vestimenta, ele vale mais que este guia."
+  },
+  {
+   "tipo": "looks",
+   "titulo": "Fim de semana",
+   "lead": "As mesmas peças, com outro sapato.",
+   "looks": [
+    {
+     "nome": "Passeio",
+     "quando": "18 a 26 °C",
+     "texto": "Camiseta marinho, calça areia, tênis branco.",
+     "dica": "Escuro em cima, claro embaixo.",
+     "pecas": [
+      "camiseta_marinho",
+      "calca_areia",
+      "tenis"
+     ]
+    },
+    {
+     "nome": "Meia-estação",
+     "quando": "14 a 20 °C",
+     "texto": "Jaqueta oliva, camiseta marinho, jeans, tênis.",
+     "dica": "Dá para fazer sem a jaqueta.",
+     "pecas": [
+      "jaqueta_oliva",
+      "camiseta_marinho",
+      "jeans",
+      "tenis"
+     ]
+    },
+    {
+     "nome": "Jantar",
+     "quando": "Ano todo",
+     "texto": "Tricô vinho, jeans escuro, mocassim.",
+     "dica": "Arrumado sem esforço.",
+     "pecas": [
+      "trico_vinho",
+      "jeans",
+      "mocassim"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "combinacoes",
+   "titulo": "Mais duas combinações",
+   "lead": "Só com peças que já aparecem no guia.",
+   "looks": [
+    {
+     "nome": "Sexta em casa",
+     "texto": "Camisa aberta sobre a camiseta.",
+     "pecas": [
+      "camisa_azul",
+      "camiseta_marinho",
+      "jeans",
+      "tenis"
+     ]
+    },
+    {
+     "nome": "Cinema",
+     "texto": "A jaqueta com a calça de trabalho.",
+     "pecas": [
+      "jaqueta_oliva",
+      "camisa_branca",
+      "calca_preta",
+      "tenis"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "compras",
+   "lead": "**Você já tem** camisa branca, camiseta marinho, calça preta, jeans e tênis. Experimente tudo antes de comprar."
+  },
+  {
+   "tipo": "rendimento"
+  },
+  {
+   "tipo": "catalogo"
+  },
+  {
+   "tipo": "texto",
+   "titulo": "Acabamento",
+   "blocos": [
+    {
+     "h3": "Na costureira",
+     "lista": [
+      "Barra com o sapato que vai usar.",
+      "Cintura do blazer, depois de acertar o ombro."
+     ]
+    },
+    {
+     "pequeno": [
+      "**Fontes.** Dados fictícios, só para mostrar o formato.",
+      "**Imagens.** Diga aqui quais foram geradas e em que serviço."
+     ]
+    }
+   ]
+  }
+ ]
+}
